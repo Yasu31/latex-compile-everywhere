@@ -1,0 +1,27 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{cleveref}
+\usepackage{float}
+
+\begin{document}
+
+\title{How to compile the same \LaTeX document on Overleaf, GitHub Actions, and locally with Docker}
+
+\maketitle
+
+Papers can be cited like \cite{toshimitsu2022dije}, and figures can be referenced like \cref{fig:interlaken}.
+
+\begin{figure}[H]
+        \centering
+        \includegraphics[width=\columnwidth,height=.68\textheight,keepaspectratio]{interlaken.jpg}
+        \caption{Panoramic view of Interlaken, Switzerland, showing how the town is situated between two lakes, Lake Thun and Lake Brienz, hence the name "Interlaken."}
+        \label{fig:interlaken}
+\end{figure}
+
+\bibliography{bibliography}
+\bibliographystyle{plain}
+\end{document}
