@@ -23,6 +23,8 @@ and one more thing...
 1. structure the latex source files as follows:
     ```
     your_project
+    |- generate_diff.py (copy from this repo)
+    |
     |- old/
     |   `- [source files for the old version]
     |- new/
